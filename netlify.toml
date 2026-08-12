@@ -1,0 +1,12 @@
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  VITE_SUPABASE_URL = "https://deshoyqhuajgpphmbnun.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRlc2hveXFodWFqZ3BwaG1idW51biIsInJvbGUiOiJhbm9uIiwiaWF0IjoxNzU0ODI0MDAwLCJleHAiOjIwNzA0MDAwMDB9.votre_cle_complete_ici"
